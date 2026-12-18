@@ -47,7 +47,7 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
   I own this, which I can do whatever I want. Do not expect me to be so nice.
   </div>
 
-  $${\color{#b00000}MORE\ SOON,\ I'M PRACTICALLY\ DUMB\ RN.\ GO\ ASK\ IN\ ATABOOK.\}$$
+  $${\color{#b00000}MORE\ SOON,\ I'M\ PRACTICALLY\ DUMB\ RN.\ GO\ ASK\ IN\ ATABOOK.\}$$
 </details>
 <br>
 
