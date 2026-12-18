@@ -56,6 +56,7 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
 ## $${\color{#b00000}LAYER\ 1:\ LIMBO\}$$
 <br>
 $${\color{#b00000}"After\ those\ who\ refused\ choice\ come\ those\ without\ opportunity\ of\ choice.\ They\ could\ not,\ that\ is,\ choose\ Christ;\ they\ could,\ and\ did,\ choose\ human\ virtue,\ and\ for\ that\ they\ have\ their\ reward."\}$$
+
 <div align="left">
 NONE YET.
 </div>
