@@ -113,7 +113,7 @@ NONE YET.
 ## $${\color{#b00000}LAYER\ 9:\ TREACHERY\}$$
 <div align="left">
 
-  [CherrieJam](https://github.com/CherrieJam) is PonyTown's Windblade (Transformera)!
+  [CherrieJam](https://github.com/CherrieJam) $${\color{#670626}is\ PonyTown's\ Windblade\ (Transformers)!}$$
 </div>
 <br>
 
