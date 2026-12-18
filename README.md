@@ -96,7 +96,8 @@ NONE YET.
 
 ## $${\color{#b00000}LAYER\ 7:\ VIOLENCE\}$$
 <div align="left">
-NONE YET.
+
+  [Miss-Maxis](https://github.com/Miss-Maxis) is PonyTown's Miss Maxis/Margaret Cariton (OC)!
 </div>
 <br>
 
