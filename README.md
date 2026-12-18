@@ -54,6 +54,8 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
 <img width="1500" height="150" alt="tumblr_959a5239813b7e1e69e12ae862a88a1c_93f7a00e_2048" src="https://github.com/user-attachments/assets/9247e520-e0a6-4b49-90f0-6d2cf74ecd21" />
 
 ## $${\color{#b00000}LAYER\ 1:\ LIMBO\}$$
+<br>
+$${\color{#b00000}"After\ those\ who\ refused\ choice\ come\ those\ without\ opportunity\ of\ choice.\ They\ could\ not,\ that\ is,\ choose\ Christ;\ they\ could,\ and\ did,\ choose\ human\ virtue,\ and\ for\ that\ they\ have\ their\ reward."\}$$
 <div align="left">
 NONE YET.
 </div>
