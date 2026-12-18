@@ -17,7 +17,9 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
 <details>
   <summary>$\color{#b00000}{\textsf{NOTE.}}$</summary>
   
-  $${\color{#b00000}THIS\ IS\ NOT\ BASED\ OF\ LIMBUS\ COMPANY,\ ULTRAKILL\ OR\ OTHER\ GAMES\ THAT\ HAS\ DANTE\ AND\ VERGIL/VERGILIUS.\}$$
+  $${\color{#b00000}THIS\ IS\ NOT\ BASED\ OF\ LIMBUS\ COMPANY,\ ULTRAKILL\
+  <br>
+  OR\ OTHER\ GAMES\ THAT\ HAS\ DANTE\ AND\ VERGIL/VERGILIUS.\}$$
 
   $${\color{#b00000}ALL\ USERS\ WILL\ BE\ ARRANGED\ ALPHABETICALLY.\}$$
 </details>
