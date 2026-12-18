@@ -1,5 +1,7 @@
 <div align="center">
   
+<img width="1080" height="5" alt="tumblr_17d391af52179f7ffe4d62ae6c3ccc35_eafe0156_1280" src="https://github.com/user-attachments/assets/534f3a58-bebd-43ff-a45e-f5c5d2871f88" />
+  
   ![Profile Views](https://komarev.com/ghpvc/?username=pt-inferno&label=Profile%20views&color=b00000&style=flat)
 
 # $${\color{#b00000}INFERNO\}$$
@@ -9,68 +11,100 @@
 $${\color{#b00000}Where\ I\ determine\ your\ place\ in\ hell,\ sinner.\}$$
 
 $${\color{#b00000}List\ down\ your\ sins\}$$ [here](https://pt-inferno.atabook.org/)$${\color{#b00000}.\}$$
+<br>
+$${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
 
 <details>
-  <summary>$\color{#b00000}{\textsf{REMINDER}}$</summary>
+  <summary>$\color{#b00000}{\textsf{NOTE.}}$</summary>
   
   $${\color{#b00000}THIS\ IS\ NOT\ BASED\ OF\ LIMBUS\ COMPANY,\ ULTRAKILL\ OR\ OTHER\ GAMES\ THAT\ HAS\ DANTE\ AND\ VERGIL/VERGILIUS.\}$$
+
+  $${\color{#b00000}ALL\ USERS\ WILL\ BE\ ARRANGED\ ALPHABETICALLY.\}$$
 </details>
 
-<img width="1080" height="5" alt="tumblr_17d391af52179f7ffe4d62ae6c3ccc35_eafe0156_1280" src="https://github.com/user-attachments/assets/534f3a58-bebd-43ff-a45e-f5c5d2871f88" />
+<details>
+  <summary>$\color{#b00000}{\textsf{FAQ.}}$</summary>
+  <div align="left">
+    
+  $${\color{#b00000}WHEN\ UPDATE?\}$$
+  <br>
+  Usually could be daily, sometimes weekends. But if your name isn't there after a week, do **NOT** spam for me to see it. (In which if you do, higher chance to not get added, and that's on you.)
+
+  $${\color{#b00000}CAN\ I\ GET\ NOMINATED\ AS\ AN\ ALREADY\ TAKEN\ CHARACTER?\}$$
+  <br>
+  Obvious answer, **NO**. It depends if that person who had it before is problematic, then yes.
+  
+  $${\color{#b00000}WHY\ AM\ I\ REMOVED/REPLACED?\}$$
+  <br>
+  Practically you're problematic enough to deserve, loser. No chances on redeeming it for a new one either.
+  
+  $${\color{#b00000}HOW\ CHARACTERS\ PER\ PERSON?\}$$
+  <br>
+  **One**. Just one. If you make an alt account for another one, I will not accept it.
+
+  $${\color{#b00000}WHY\ ARE\ YOU\ SO\ RUDE?\}$$
+  <br>
+  I own this, which I can do whatever I want. Do not expect me to be so nice.
+  </div>
+
+  $${\color{#b00000}MORE\ SOON,\ I'M PRACTICALLY\ DUMB\ RN.\ GO\ ASK\ IN\ ATABOOK.\}$$
+</details>
+<br>
+
+<img width="1500" height="150" alt="tumblr_959a5239813b7e1e69e12ae862a88a1c_93f7a00e_2048" src="https://github.com/user-attachments/assets/9247e520-e0a6-4b49-90f0-6d2cf74ecd21" />
 
 ## $${\color{#b00000}LAYER\ 1:\ LIMBO\}$$
 <div align="left">
 NONE YET.
 </div>
-  
-<img width="1080" height="5" alt="tumblr_17d391af52179f7ffe4d62ae6c3ccc35_eafe0156_1280" src="https://github.com/user-attachments/assets/534f3a58-bebd-43ff-a45e-f5c5d2871f88" />
+<br>
 
 ## $${\color{#b00000}LAYER\ 2:\ LUST\}$$
 <div align="left">
 NONE YET.
 </div>
-
-<img width="1080" height="5" alt="tumblr_17d391af52179f7ffe4d62ae6c3ccc35_eafe0156_1280" src="https://github.com/user-attachments/assets/534f3a58-bebd-43ff-a45e-f5c5d2871f88" />
+<br>
 
 ## $${\color{#b00000}LAYER\ 3:\ GLUTTONY\}$$
 <div align="left">
 NONE YET.
 </div>
-
-<img width="1080" height="5" alt="tumblr_17d391af52179f7ffe4d62ae6c3ccc35_eafe0156_1280" src="https://github.com/user-attachments/assets/534f3a58-bebd-43ff-a45e-f5c5d2871f88" />
+<br>
 
 ## $${\color{#b00000}LAYER\ 4:\ GREED\}$$
 <div align="left">
 NONE YET.
 </div>
-
-<img width="1080" height="5" alt="tumblr_17d391af52179f7ffe4d62ae6c3ccc35_eafe0156_1280" src="https://github.com/user-attachments/assets/534f3a58-bebd-43ff-a45e-f5c5d2871f88" />
+<br>
 
 ## $${\color{#b00000}LAYER\ 5:\ WRATH\}$$
 <div align="left">
 NONE YET.
 </div>
-
-<img width="1080" height="5" alt="tumblr_17d391af52179f7ffe4d62ae6c3ccc35_eafe0156_1280" src="https://github.com/user-attachments/assets/534f3a58-bebd-43ff-a45e-f5c5d2871f88" />
+<br>
 
 ## $${\color{#b00000}LAYER\ 6:\ HERESY\}$$
 <div align="left">
 NONE YET.
 </div>
-
-<img width="1080" height="5" alt="tumblr_17d391af52179f7ffe4d62ae6c3ccc35_eafe0156_1280" src="https://github.com/user-attachments/assets/534f3a58-bebd-43ff-a45e-f5c5d2871f88" />
+<br>
 
 ## $${\color{#b00000}LAYER\ 7:\ VIOLENCE\}$$
 <div align="left">
 NONE YET.
 </div>
-
-<img width="1080" height="5" alt="tumblr_17d391af52179f7ffe4d62ae6c3ccc35_eafe0156_1280" src="https://github.com/user-attachments/assets/534f3a58-bebd-43ff-a45e-f5c5d2871f88" />
+<br>
 
 ## $${\color{#b00000}LAYER\ 8:\ FRAUD\}$$
-
-<img width="1080" height="5" alt="tumblr_17d391af52179f7ffe4d62ae6c3ccc35_eafe0156_1280" src="https://github.com/user-attachments/assets/534f3a58-bebd-43ff-a45e-f5c5d2871f88" />
+<div align="left">
+NONE YET.
+</div>
+<br>
 
 ## $${\color{#b00000}LAYER\ 9:\ TREACHERY\}$$
+<div align="left">
+NONE YET.
+</div>
+<br>
 
 <img width="1080" height="5" alt="tumblr_17d391af52179f7ffe4d62ae6c3ccc35_eafe0156_1280" src="https://github.com/user-attachments/assets/534f3a58-bebd-43ff-a45e-f5c5d2871f88" />
