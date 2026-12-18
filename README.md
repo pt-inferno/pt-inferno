@@ -86,7 +86,7 @@ NONE YET.
 
   [IamwhatIhate](https://github.com/IamwhatIhate) is PonyTown's Faker (EXE)!
   <br>
-  [rrokia13](https://github.com/rrokia13) is PonyTown's Faker (St Solis Version, Sinister Minds Album)!
+  [rrokia13](https://github.com/rrokia13) $${\color{#7d43da}is\ PonyTown's\ St\ Solis\ (Sinister\ Minds)!}$$
 </div>
 <br>
 
