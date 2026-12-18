@@ -98,7 +98,8 @@ NONE YET.
 
 ## $${\color{#b00000}LAYER\ 8:\ FRAUD\}$$
 <div align="left">
-NONE YET.
+
+[hug0vlad](https://github.com/hug0vlad) $${\color{#7a619b}is\ PonyTown's\ Hugo\ Vlad\ (Zenless\ Zone\ Zero)!}$$
 </div>
 <br>
 
