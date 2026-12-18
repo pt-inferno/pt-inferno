@@ -68,7 +68,8 @@ NONE YET.
 
 ## $${\color{#b00000}LAYER\ 3:\ GLUTTONY\}$$
 <div align="left">
-NONE YET.
+  
+  [forgedshadows](https://github.com/forgedshadows) is PonyTown's Rumia (Touhou)!
 </div>
 <br>
 
@@ -80,7 +81,10 @@ NONE YET.
 
 ## $${\color{#b00000}LAYER\ 5:\ WRATH\}$$
 <div align="left">
-NONE YET.
+
+  [IamwhatIhate](https://github.com/IamwhatIhate) is PonyTown's Faker (EXE)!
+  <br>
+  [rrokia13](https://github.com/rrokia13) is PonyTown's Faker (St Solis Version, Sinister Minds Album)!
 </div>
 <br>
 
@@ -98,14 +102,15 @@ NONE YET.
 
 ## $${\color{#b00000}LAYER\ 8:\ FRAUD\}$$
 <div align="left">
-
-[hug0vlad](https://github.com/hug0vlad) $${\color{#7a619b}is\ PonyTown's\ Hugo\ Vlad\ (Zenless\ Zone\ Zero)!}$$
+  
+  [hug0vlad](https://github.com/hug0vlad) $${\color{#7a619b}is\ PonyTown's\ Hugo\ Vlad\ (Zenless\ Zone\ Zero)!}$$
 </div>
 <br>
 
 ## $${\color{#b00000}LAYER\ 9:\ TREACHERY\}$$
 <div align="left">
-NONE YET.
+
+  [CherrieJam](https://github.com/CherrieJam) is PonyTown's Windblade (Transformera)!
 </div>
 <br>
 
