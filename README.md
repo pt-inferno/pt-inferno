@@ -9,6 +9,6 @@ $${\color{#b00000}Where\ I\ determine\ your\ place\ in\ hell,\ sinner.\}$$
 $${\color{#b00000}List\ down\ your\ sins\}$$ [here](https://pt-inferno.atabook.org/)$${\color{#b00000}.\}$$
 
 ---
-$${\color{#b00000}LAYER 1\}$$
+$${\color{#b00000}LAYER\ 1\}$$
 
 $${\color{#b00000}LIMBO\}$$
