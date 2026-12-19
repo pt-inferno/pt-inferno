@@ -105,6 +105,8 @@ NONE YET.
 
   [fallensoul](https://github.com/fallenssoul) $${\color{#ED1B24}is\ PonyTown's\ Chara\ (UNDERTALE)!}$$
   <br>
+  [lord0x0forever100](https://github.com/lord0x0forever100) is PonyTown's Lord X (SONIC.EXE)!
+  <br>
   [Miss-Maxis](https://github.com/Miss-Maxis) is PonyTown's Miss Maxis/Margaret Cariton (OC)!
 </div>
 <br>
