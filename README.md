@@ -104,6 +104,7 @@ NONE YET.
 <div align="left">
 
   [fallensoul](https://github.com/fallenssoul) $${\color{#ED1B24}is\ PonyTown's\ Chara\ (UNDERTALE)!}$$
+  <br>
   [Miss-Maxis](https://github.com/Miss-Maxis) is PonyTown's Miss Maxis/Margaret Cariton (OC)!
 </div>
 <br>
