@@ -44,6 +44,9 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
   <br>
   **One**. Just one. If you make an alt account for another one, I will not accept it.
 
+  $${\color{#b00000}HOW\ DO\ I\ REMOVE\ SOMEONE\ PROBLEMATIC?\}$$
+  Write in Atabook and send the evidence in message. I will personally look into it and decide.
+
   $${\color{#b00000}WHY\ ARE\ YOU\ SO\ RUDE?\}$$
   <br>
   I own this, which I can do whatever I want. Do not expect me to be so nice.
