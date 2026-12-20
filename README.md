@@ -62,7 +62,8 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
 ## $${\color{#b00000}LAYER\ 1:\ LIMBO\}$$
 
 <div align="left">
-NONE YET.
+  
+  [flowersan02](https://github.com/flowersan02) is PonyTown's Elliot (Work At A Pizza Place)!
 </div>
 <br>
 
@@ -74,20 +75,26 @@ NONE YET.
 
 ## $${\color{#b00000}LAYER\ 3:\ GLUTTONY\}$$
 <div align="left">
-  
+
+  [dearvoidstar](https://github.com/dearvoidstar) $${\color{#9A82A1}is\ PonyTown's\ Noli\ (Roblox Myth)!}$$
+  <br>
   [forgedshadows](https://github.com/forgedshadows) is PonyTown's Rumia (Touhou)!
+  <br>
+  [iiknife](https://github.com/iiknife) $${\color{#9B9B9E}is\ PonyTown's\ Wallter\ Brickstone\ (REGRETEVATOR)!}$$
 </div>
 <br>
 
 ## $${\color{#b00000}LAYER\ 4:\ GREED\}$$
 <div align="left">
-NONE YET.
+[theultimatekohamster](https://github.com/theultimatekohamster) is PonyTown's iTrapped (Roblox)!
 </div>
 <br>
 
 ## $${\color{#b00000}LAYER\ 5:\ WRATH\}$$
 <div align="left">
 
+  [altarofthenightshade](https://github.com/altarofnightshade) $${\color{#A47DAB}is\ PonyTown's\ Azure\ (Forsaken)!}$$
+  <br>
   [IamwhatIhate](https://github.com/IamwhatIhate) $${\color{#F7B3E0}is\ PonyTown's\ Faker\ (EXE)!}$$
   <br>
   [rrokia13](https://github.com/rrokia13) $${\color{#7d43da}is\ PonyTown's\ St\ Solis\ (Sinister\ Minds)!}$$
@@ -103,11 +110,17 @@ NONE YET.
 ## $${\color{#b00000}LAYER\ 7:\ VIOLENCE\}$$
 <div align="left">
 
+  [D3V0TION](https://github.com/D3V0TION) is PonyTown's 1x1x1x1 (Forsaken)!
+  <br>
   [fallensoul](https://github.com/fallenssoul) $${\color{#ED1B24}is\ PonyTown's\ Chara\ (UNDERTALE)!}$$
   <br>
   [lord0x0forever100](https://github.com/lord0x0forever100) is PonyTown's Lord X (SONIC.EXE)!
   <br>
   [Miss-Maxis](https://github.com/Miss-Maxis) $${\color{#ff0000}is\ PonyTown's\ Miss\ Maxis/Margaret\ Carlton\ (OC)!}$$
+  <br>
+  [R3QUI3MSINN3R](https://github.com/R3QUI3MSINN3R) $${\color{#c30010}is\ PonyTown's\ Pizza\ Guy\ (Pizza\ Game\ Beta)!}$$
+  <br>
+  [SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST) is PonyTown's Mafioso (Forsaken)!
   <br>
   [twottimey](https://github.com/twottimey) $${\color{#7990BE}is\ PonyTown's\ Two\ Time\ (Forsaken)!}$$
 </div>
