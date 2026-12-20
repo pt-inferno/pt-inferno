@@ -86,7 +86,8 @@ NONE YET.
 
 ## $${\color{#b00000}LAYER\ 4:\ GREED\}$$
 <div align="left">
-[theultimatekohamster](https://github.com/theultimatekohamster) is PonyTown's iTrapped (Roblox)!
+  
+  [theultimatekohamster](https://github.com/theultimatekohamster) is PonyTown's iTrapped (Roblox)!
 </div>
 <br>
 
