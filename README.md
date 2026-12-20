@@ -34,7 +34,7 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
 
   $${\color{#b00000}WHAT\ IF\ MY\ GITHUB\ LOOKS\ ASS\ UNFINISHED?\}$$
   <br>
-  I do not care less if it's unfinished or not. I do follow the 'First come, First serve rule'. Unless you fuckers decided to make a whole new account for this, then I will not accept you.
+  I do not care less if it's unfinished or not. I do follow the 'First come, First serve' rule. Unless you fuckers decided to make a whole new account for this, then I will not accept you.
 
   $${\color{#b00000}CAN\ I\ GET\ NOMINATED\ AS\ AN\ ALREADY\ TAKEN\ CHARACTER?\}$$
   <br>
