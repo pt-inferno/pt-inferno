@@ -32,9 +32,13 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
   <br>
   Usually could be daily, sometimes weekends. But if your name isn't there after a week, do **NOT** spam for me to see it. (In which if you do, higher chance to not get added, and that's on you.)
 
+  $${\color{#b00000}WHAT\ IF\ MY\ GITHUB\ LOOKS\ ASS\ UNFINISHED?\}$$
+  I do not care less if it's unfinished or not. I do follow the 'First come, First serve rule'. Unless you fuckers decided to make a whole new account for this, then I will not accept you.
+
   $${\color{#b00000}CAN\ I\ GET\ NOMINATED\ AS\ AN\ ALREADY\ TAKEN\ CHARACTER?\}$$
   <br>
   Obvious answer, **NO**. It depends if that person who had it before is problematic, then yes.
+  <br>
   
   $${\color{#b00000}WHY\ AM\ I\ REMOVED/REPLACED?\}$$
   <br>
