@@ -81,7 +81,7 @@ NONE YET.
 ## $${\color{#b00000}LAYER\ 3:\ GLUTTONY\}$$
 <div align="left">
 
-  [dearvoidstar](https://github.com/dearvoidstar) $${\color{#9A82A1}is\ PonyTown's\ Noli\ (Roblox Myth)!}$$
+  [dearvoidstar](https://github.com/dearvoidstar) $${\color{#9A82A1}is\ PonyTown's\ Noli\ (Roblox\ Myth)!}$$
   <br>
   [forgedshadows](https://github.com/forgedshadows) is PonyTown's Rumia (Touhou)!
   <br>
