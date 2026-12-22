@@ -74,7 +74,8 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
 
 ## $${\color{#b00000}LAYER\ 2:\ LUST\}$$
 <div align="left">
-NONE YET.
+
+  [theemotionalside](https://github.com/theemotionalside) $${\color{#35283D}is\ PonyTown's\ The\ Heart\ (Chonny's\ Charming\ Chaos\ Compedium)!}$$
 </div>
 <br>
 
@@ -99,9 +100,17 @@ NONE YET.
 ## $${\color{#b00000}LAYER\ 5:\ WRATH\}$$
 <div align="left">
 
+  [2099s](https://github.com/2099s) $${\color{#D40000}is\ PonyTown's\ Miguel\ O'Hara\ (ATSV/Marvel\ Comics)!}$$
+  <br>
+  [amechanirl](https://github.com/amechanirl) $${\color{$f3bbe7}is\ PonyTown's\ Ame-Chan/K-Angel\ (Needy\ Streamer\ Overdose/Overload)!}$$
+  <br>
   [altarofthenightshade](https://github.com/altarofnightshade) $${\color{#A47DAB}is\ PonyTown's\ Azure\ (Forsaken)!}$$
   <br>
+  [disorderlyfashion](https://github.com/disorderlyfashion) $${\color{#461421}is\ PonyTown's\ Blitzø\ (Helluva\ Boss)!}$$
+  <br>
   [IamwhatIhate](https://github.com/IamwhatIhate) $${\color{#F7B3E0}is\ PonyTown's\ Faker\ (EXE)!}$$
+  <br>
+  [Jeverus](https://github.com/Jeverus) $${\color{red}is\ PonyTown's\ Slasher\ (Forsaken)!}$$
   <br>
   [rrokia13](https://github.com/rrokia13) $${\color{#7d43da}is\ PonyTown's\ St\ Solis\ (Sinister\ Minds)!}$$
 </div>
@@ -116,6 +125,8 @@ NONE YET.
 ## $${\color{#b00000}LAYER\ 7:\ VIOLENCE\}$$
 <div align="left">
 
+  [cIimmy](https://github.com/cIimmy) $${\color{#fcba03}is\ PonyTown's\ Jimmy\ Valmer\ (South Park)!}$$
+  <br>
   [D3V0TION](https://github.com/D3V0TION) is PonyTown's 1x1x1x1 (Forsaken)!
   <br>
   [fallensoul](https://github.com/fallenssoul) $${\color{#ED1B24}is\ PonyTown's\ Chara\ (UNDERTALE)!}$$
@@ -134,8 +145,14 @@ NONE YET.
 
 ## $${\color{#b00000}LAYER\ 8:\ FRAUD\}$$
 <div align="left">
-  
+
+  [DRAGULUST](https://github.com/DRAGULUST) $${\color{#988558}is\ PonyTown's\ Dean\ Winchester\ (Supernatural)!}$$
+  <br>
   [hug0vlad](https://github.com/hug0vlad) $${\color{#7a619b}is\ PonyTown's\ Hugo\ Vlad\ (Zenless\ Zone\ Zero)!}$$
+  <br>
+  [meowfilled](https://github.com/meowfilled) $${\color{#FFDDF4}is\ PonyTown's\ Stan\ Marsh\ (South\ Park)!}$$
+  <br>
+  [T0R4X](https://github.com/T0R4X) $${\color{red}is\ PonyTown's\ Medic\ (Team\ Fortress\ 2)!}$$
 </div>
 <br>
 
