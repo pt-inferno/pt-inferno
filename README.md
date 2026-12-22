@@ -102,7 +102,7 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
 
   [2099s](https://github.com/2099s) $${\color{#D40000}is\ PonyTown's\ Miguel\ O'Hara\ (ATSV/Marvel\ Comics)!}$$
   <br>
-  [amechanirl](https://github.com/amechanirl) $${\color{$f3bbe7}is\ PonyTown's\ Ame-Chan/K-Angel\ (Needy\ Streamer\ Overdose/Overload)!}$$
+  [amechanirl](https://github.com/amechanirl) $${\color{$f3bbe7}is\ PonyTown's\ Ame-Chan/K-Angel\ (Needy\ Streamer\ Overload)!}$$
   <br>
   [altarofthenightshade](https://github.com/altarofnightshade) $${\color{#A47DAB}is\ PonyTown's\ Azure\ (Forsaken)!}$$
   <br>
