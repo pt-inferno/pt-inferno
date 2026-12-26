@@ -1,4 +1,6 @@
 <div align="center">
+
+# UPDATE SOON BEFORE NEW YEAR'S EVE, OWNER IS VERY TIRED IN THESE CURRENT DAYS.
   
 <img width="1080" height="5" alt="tumblr_17d391af52179f7ffe4d62ae6c3ccc35_eafe0156_1280" src="https://github.com/user-attachments/assets/534f3a58-bebd-43ff-a45e-f5c5d2871f88" />
   
