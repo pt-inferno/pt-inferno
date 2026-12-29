@@ -1,7 +1,6 @@
 <div align="center">
 
-# UPDATED WITH NEW FAQs. 
-  
+# UPDATED WITH NEW FAQs.
 <img width="1080" height="5" alt="tumblr_17d391af52179f7ffe4d62ae6c3ccc35_eafe0156_1280" src="https://github.com/user-attachments/assets/534f3a58-bebd-43ff-a45e-f5c5d2871f88" />
   
   ![Profile Views](https://komarev.com/ghpvc/?username=pt-inferno&label=Profile%20views&color=b00000&style=flat)
@@ -38,9 +37,12 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
   <br>
   I do not care less if it's unfinished or not. I do follow the 'First come, First serve' rule. Unless you fuckers decided to make a whole new account for this, then I will not accept you.
 
-  $${\color{#b00000}IS\ THIS\ SOMETHING\ THAT\ I\ SHOULD\ CONSIDER\ SERIOUS?\}$$
+  $${\color{#b00000}IS\ THIS\ SOMETHING\ THAT\ I\ SHOULD\ CONSIDER\ SERIOUS?\}$$ **(NEW)**
   <br>
-  For god's sake, **MAYBE**. If you ARE serious on getting on a fucking title account's page. DO NOT COME TO ME LISTING 'CRIMES' YOU THINK YOUR CHARACTER DID WITH 'I THINK' IN THE TITLE OR DOCUMENT ITSELF. IMAGE OF SHAME FROM @/sanguinesilence.
+  For god's sake, **MAYBE**. If you ARE serious on getting on a fucking title account's page. DO NOT COME TO ME LISTING 'CRIMES' YOU THINK YOUR CHARACTER DID WITH 'I THINK' IN THE TITLE OR DOCUMENT ITSELF. DO NOT PUT ADDITIONAL SHIT LIKE 'YOUR KINSONA' OR WHATEVER. I DO NOT CARE IF THEY ARE OR NOT.
+  <br>
+  IMAGE OF SHAME BY @/sanguinesilence.
+  <br>
   <img width="420" height="75" alt="image" src="https://github.com/user-attachments/assets/7d68fd8f-01dc-4530-8736-80774e66de44" />
 
   $${\color{#b00000}CAN\ I\ GET\ NOMINATED\ AS\ AN\ ALREADY\ TAKEN\ CHARACTER?\}$$
@@ -59,6 +61,10 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
   $${\color{#b00000}HOW\ DO\ I\ REMOVE\ SOMEONE\ PROBLEMATIC?\}$$
   <br>
   Write in Atabook and send the evidence in message. I will personally look into it and decide.
+
+  $${\color{#b00000}CAN\ I\ CONTACT\ OWNER\ FOR\ MORE\ INFORMATION?\}$$ **(NEW)**
+  <br>
+  Personally and professionally no. You can only *try* to contact me personally when I'm ingame or using discord if you give me your user.
 
   $${\color{#b00000}WHY\ ARE\ YOU\ SO\ RUDE?\}$$
   <br>
@@ -124,6 +130,8 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
   [Jeverus](https://github.com/Jeverus) $${\color{red}is\ PonyTown's\ Slasher\ (Forsaken)!}$$
   <br>
   [rrokia13](https://github.com/rrokia13) $${\color{#7d43da}is\ PonyTown's\ St\ Solis\ (Sinister\ Minds)!}$$
+  <br>
+  [sweetdovey](https://github.com/sweetdovey) $${\color{#1923B0}is\ PonyTown's\ One\ (BFDI)!}$$
 </div>
 <br>
 
