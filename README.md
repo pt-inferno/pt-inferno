@@ -1,6 +1,6 @@
 <div align="center">
 
-# UPDATED WITH NEW FAQs.
+# UPDATED WITH NEW FAQs. WILL UPDATE SOON WITH A NEW IMAGE OF SHAME THING IF FOOLISH SINNERS APPEAR MORE.
 <img width="1080" height="5" alt="tumblr_17d391af52179f7ffe4d62ae6c3ccc35_eafe0156_1280" src="https://github.com/user-attachments/assets/534f3a58-bebd-43ff-a45e-f5c5d2871f88" />
   
   ![Profile Views](https://komarev.com/ghpvc/?username=pt-inferno&label=Profile%20views&color=b00000&style=flat)
@@ -137,16 +137,21 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
 
 ## $${\color{#b00000}LAYER\ 6:\ HERESY\}$$
 <div align="left">
-NONE YET.
+
+  [TheLongLongHoliday](https://github.com/TheLongLongHoliday)  $${\color{yellow}is\ PonyTown's\ Lore\ (Star\ Trek)!}$$
 </div>
 <br>
 
 ## $${\color{#b00000}LAYER\ 7:\ VIOLENCE\}$$
 <div align="left">
 
+  [antoneIIi](https://github.com/antoneIIi)  $${\color{#4adbff}is\ PonyTown's\ Orel\ (Moral\ Orel)!}$$
+  <br>
   [cIimmy](https://github.com/cIimmy) $${\color{#fcba03}is\ PonyTown's\ Jimmy\ Valmer\ (South Park)!}$$
   <br>
   [D3V0TION](https://github.com/D3V0TION) is PonyTown's 1x1x1x1 (Forsaken)!
+  <br>
+  [dr-vanta](https://github.com/dr-vanta)  $${\color{#98FEFE}is\ PonyTown's\ Dr.Vanta\ (Loomian\ Legacy)!}$$
   <br>
   [fallensoul](https://github.com/fallenssoul) $${\color{#ED1B24}is\ PonyTown's\ Chara\ (UNDERTALE)!}$$
   <br>
