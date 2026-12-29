@@ -1,6 +1,6 @@
 <div align="center">
 
-# UPDATE SOON BEFORE NEW YEAR'S EVE, OWNER IS VERY TIRED IN THESE CURRENT DAYS.
+# UPDATED WITH NEW FAQs. 
   
 <img width="1080" height="5" alt="tumblr_17d391af52179f7ffe4d62ae6c3ccc35_eafe0156_1280" src="https://github.com/user-attachments/assets/534f3a58-bebd-43ff-a45e-f5c5d2871f88" />
   
@@ -38,6 +38,11 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
   <br>
   I do not care less if it's unfinished or not. I do follow the 'First come, First serve' rule. Unless you fuckers decided to make a whole new account for this, then I will not accept you.
 
+  $${\color{#b00000}IS\ THIS\ SOMETHING\ THAT\ I\ SHOULD\ CONSIDER\ SERIOUS?\}$$
+  <br>
+  For god's sake, **MAYBE**. If you ARE serious on getting on a fucking title account's page. DO NOT COME TO ME LISTING 'CRIMES' YOU THINK YOUR CHARACTER DID WITH 'I THINK' IN THE TITLE OR DOCUMENT ITSELF. IMAGE OF SHAME FROM @/sanguinesilence.
+  <img width="420" height="75" alt="image" src="https://github.com/user-attachments/assets/7d68fd8f-01dc-4530-8736-80774e66de44" />
+
   $${\color{#b00000}CAN\ I\ GET\ NOMINATED\ AS\ AN\ ALREADY\ TAKEN\ CHARACTER?\}$$
   <br>
   Obvious answer, **NO**. It depends if that person who had it before is problematic, then yes.
@@ -69,7 +74,9 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
 ## $${\color{#b00000}LAYER\ 1:\ LIMBO\}$$
 
 <div align="left">
-  
+
+  [Crazybloxer](https://github.com/Crazybloxer) $${\color{purple}is\ PonyTown's\ Crazyblox\ (Flood Escape)!}$$
+  <br>
   [flowersan02](https://github.com/flowersan02) is PonyTown's Elliot (Work At A Pizza Place)!
 </div>
 <br>
@@ -104,6 +111,8 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
 
   [2099s](https://github.com/2099s) $${\color{#D40000}is\ PonyTown's\ Miguel\ O'Hara\ (ATSV/Marvel\ Comics)!}$$
   <br>
+  [Aspenolia](https://github.com/Aspenolia) $${\color{#9b7c6a}is\ PonyTown's\ Lord\ Azurewrath\ (VOIDTALES)!}$$
+  <br>
   [amechanirl](https://github.com/amechanirl) $${\color{#f3bbe7}is\ PonyTown's\ Ame-Chan/K-Angel\ (Needy\ Streamer\ Overload)!}$$
   <br>
   [altarofthenightshade](https://github.com/altarofnightshade) $${\color{#A47DAB}is\ PonyTown's\ Azure\ (Forsaken)!}$$
@@ -132,6 +141,8 @@ NONE YET.
   [D3V0TION](https://github.com/D3V0TION) is PonyTown's 1x1x1x1 (Forsaken)!
   <br>
   [fallensoul](https://github.com/fallenssoul) $${\color{#ED1B24}is\ PonyTown's\ Chara\ (UNDERTALE)!}$$
+  <br>
+  [god-of-stories](https://github.com/god-of-stories) $${\color{#73a638}is\ PonyTown's\ Loki\ Laufeyson\ (MARVEL)!}$$
   <br>
   [lord0x0forever100](https://github.com/lord0x0forever100) is PonyTown's Lord X (SONIC.EXE)!
   <br>
