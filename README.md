@@ -1,6 +1,8 @@
 <div align="center">
 
-# UPDATED WITH NEW FAQs. WILL UPDATE SOON WITH A NEW IMAGE OF SHAME THING IF FOOLISH SINNERS APPEAR MORE.
+# UPDATED AGAIN WITH BETTER WORDING ON ONE OF THE FAQs.
+*taking a break, will continue updating on start of feb*
+
 <img width="1080" height="5" alt="tumblr_17d391af52179f7ffe4d62ae6c3ccc35_eafe0156_1280" src="https://github.com/user-attachments/assets/534f3a58-bebd-43ff-a45e-f5c5d2871f88" />
   
   ![Profile Views](https://komarev.com/ghpvc/?username=pt-inferno&label=Profile%20views&color=b00000&style=flat)
@@ -39,11 +41,7 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
 
   $${\color{#b00000}IS\ THIS\ SOMETHING\ THAT\ I\ SHOULD\ CONSIDER\ SERIOUS?\}$$ **(NEW)**
   <br>
-  For god's sake, **MAYBE**. If you ARE serious on getting on a fucking title account's page. DO NOT COME TO ME LISTING 'CRIMES' YOU THINK YOUR CHARACTER DID WITH 'I THINK' IN THE TITLE OR DOCUMENT ITSELF. DO NOT PUT ADDITIONAL SHIT LIKE 'YOUR KINSONA' OR WHATEVER. I DO NOT CARE IF THEY ARE OR NOT.
-  <br>
-  IMAGE OF SHAME BY @/sanguinesilence.
-  <br>
-  <img width="420" height="75" alt="image" src="https://github.com/user-attachments/assets/7d68fd8f-01dc-4530-8736-80774e66de44" />
+  For god's sake, **MAYBE**. If you ARE serious on getting on a fucking title account's page. DO NOT COME TO ME LISTING 'CRIMES' YOU THINK YOUR CHARACTER DID WITH ADDITIONAL SHIT LIKE 'YOUR KINSONA' OR WHATEVER.
 
   $${\color{#b00000}CAN\ I\ GET\ NOMINATED\ AS\ AN\ ALREADY\ TAKEN\ CHARACTER?\}$$
   <br>
@@ -84,6 +82,8 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
   [Crazybloxer](https://github.com/Crazybloxer) $${\color{purple}is\ PonyTown's\ Crazyblox\ (Flood\ Escape)!}$$
   <br>
   [flowersan02](https://github.com/flowersan02) is PonyTown's Elliot (Work At A Pizza Place)!
+  <br>
+  [sanguinesilence](https://github.com/sanguinesilence) $${\color{#8D112A}is\ PonyTown's\ Blot\ (Dandy's\ World)!}$$
 </div>
 <br>
 
@@ -124,6 +124,8 @@ $${\color{#b00000}(more\ info\ in\ atabook,\ ok?\ ok.)\}$$
   [altarofthenightshade](https://github.com/altarofnightshade) $${\color{#A47DAB}is\ PonyTown's\ Azure\ (Forsaken)!}$$
   <br>
   [disorderlyfashion](https://github.com/disorderlyfashion) $${\color{#461421}is\ PonyTown's\ Blitzø\ (Helluva\ Boss)!}$$
+  <br>
+  [hirruverse](https://github.com/hirruverse) $${\color{#fff400}is\ PonyTown's\ Bill\ Cipher\ (Gravity\ Falls)!}$$
   <br>
   [IamwhatIhate](https://github.com/IamwhatIhate) $${\color{#F7B3E0}is\ PonyTown's\ Faker\ (EXE)!}$$
   <br>
